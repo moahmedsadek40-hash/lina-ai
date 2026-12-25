@@ -6,10 +6,10 @@ An Arabic voice assistant for Android. It helps open apps, make calls, send mess
 
 ## التحميل / Download
 
-آخر إصدار: **v2.0**
+آخر إصدار: **v2.1**
 
-- صفحة الإصدار / Release page: https://github.com/moahmedsadek40-hash/lina-ai/releases/tag/v2.0
-- تحميل مباشر للـ APK / Direct APK download: https://github.com/moahmedsadek40-hash/lina-ai/releases/download/v2.0/LinaAI-2.0-750769a2.apk
+- صفحة الإصدار / Release page: https://github.com/moahmedsadek40-hash/lina-ai/releases/tag/v2.1
+- تحميل مباشر للـ APK / Direct APK download: https://github.com/moahmedsadek40-hash/lina-ai/releases/download/v2.1/LinaAI-2.1.apk
 
 ## التثبيت / Install
 
@@ -24,6 +24,6 @@ An Arabic voice assistant for Android. It helps open apps, make calls, send mess
 ## معلومات التطبيق / App info
 
 - الحزمة / Package: `com.sadek.lina`
-- الإصدار / Version: 2.0
-- كود الإصدار / Version code: 11
+- الإصدار / Version: 2.1
+- كود الإصدار / Version code: 12
 - التطبيق موقّع وجاهز للتثبيت / Signed APK, ready to install
